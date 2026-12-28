@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
+<meta name="color-scheme" content="dark" />
 <link rel="icon" href="data:," />
 <title>Radinium Compressor</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -177,6 +177,36 @@
     opacity:0;pointer-events:none;transition:.25s;z-index:50}
   .toast.show{opacity:1}
   @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+
+  /* Radinium premium theme */
+  :root{--bg:#050b18;--panel:rgba(13,25,48,.82);--panel2:rgba(21,38,68,.75);--ink:#f4f7fb;--muted:#a9b8cc;--line:rgba(148,184,230,.22);--accent:#19c8b9;--accent-soft:rgba(25,200,185,.14);--warn:#f5c66b;--warn-soft:rgba(245,198,107,.12);--danger:#ff8a7a;--danger-soft:rgba(255,138,122,.12);--dark:#030712;--radius:22px;--shadow:0 24px 60px rgba(0,0,0,.45)}
+  body{background:radial-gradient(900px 520px at 85% -10%,rgba(245,198,107,.20),transparent 60%),radial-gradient(1000px 620px at 8% 0%,rgba(25,200,185,.22),transparent 58%),linear-gradient(160deg,#071226,#050b18 55%,#030712);min-height:100vh}
+  .wrap{max-width:1120px;padding-top:28px}
+  header.top{background:linear-gradient(135deg,rgba(245,198,107,.14),rgba(25,200,185,.10));border:1px solid rgba(245,198,107,.28);border-radius:26px;padding:22px;box-shadow:var(--shadow);backdrop-filter:blur(14px)}
+  .logo{width:64px;height:64px;border-radius:20px;background:linear-gradient(140deg,#f5c66b,#19c8b9);color:#071226;box-shadow:0 14px 34px rgba(25,200,185,.35)}
+  h1{font-size:clamp(1.6rem,5vw,2.4rem);background:linear-gradient(90deg,#f7d58a,#fff,#7ef0df);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .tagline{font-size:1rem;color:#c7d4e6}
+  .privacy{background:rgba(25,200,185,.14);color:#7ef0df;border-color:rgba(25,200,185,.45)}
+  .drop{border:2px dashed rgba(126,240,223,.45);background:linear-gradient(160deg,rgba(21,38,68,.88),rgba(8,18,38,.92));border-radius:28px;padding:52px 22px;backdrop-filter:blur(14px)}
+  .drop:hover,.drop.over{border-color:#f5c66b;background:linear-gradient(160deg,rgba(38,52,82,.95),rgba(10,24,48,.95));transform:translateY(-2px)}
+  .drop .big{font-size:1.45rem}
+  .drop .icon{width:82px;height:82px;background:linear-gradient(140deg,rgba(245,198,107,.22),rgba(25,200,185,.22));color:#7ef0df;border:1px solid rgba(126,240,223,.35)}
+  .chip{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);color:#c7d4e6}
+  .btn{border-radius:14px;background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)}
+  .btn.primary{background:linear-gradient(90deg,#f5c66b,#19c8b9);border:0;color:#071226;box-shadow:0 12px 28px rgba(25,200,185,.28)}
+  .btn.big{font-size:1.15rem;padding:16px 34px;border-radius:16px}
+  section.card{border-radius:24px;backdrop-filter:blur(14px)}
+  section.card h2 .num{background:linear-gradient(140deg,#f5c66b,#19c8b9);color:#071226}
+  .preset{border-radius:18px;background:rgba(255,255,255,.045)}
+  .preset:hover{transform:translateY(-2px);border-color:rgba(126,240,223,.6)}
+  .preset.sel{border-color:#19c8b9;background:linear-gradient(160deg,rgba(25,200,185,.18),rgba(245,198,107,.10))}
+  .preset .star{background:linear-gradient(90deg,#f5c66b,#19c8b9);color:#071226}
+  select,input[type=number],input[type=text]{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);border-radius:13px}
+  .seg button.sel{background:linear-gradient(90deg,#f5c66b,#19c8b9);color:#071226}
+  .bar{height:18px;background:rgba(255,255,255,.07)}
+  .bar>i{background:linear-gradient(90deg,#f5c66b,#19c8b9,#7ef0df)}
+  .stat{border-radius:18px;background:rgba(255,255,255,.05)}
+  footer{color:#8fa3bd}
 </style>
 </head>
 <body>
