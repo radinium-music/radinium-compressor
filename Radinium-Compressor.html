@@ -586,7 +586,10 @@ function ensureFFmpeg(){
     setProgress((curPass-1+ratio)/totalPasses);
   });
   var base=new URL(".",location.href).href;
-  ffmpegLoading=inst.load({coreURL:base+"ffmpeg-core.js",wasmURL:base+"ffmpeg-core.wasm",classWorkerURL:base+"814.ffmpeg.js"}).then(function(){
+  ffmpegLoading=Promise.all([fetch(base+"ffmpeg-core.wasm.part00").then(function(r){return r.arrayBuffer()}),fetch(base+"ffmpeg-core.wasm.part01").then(function(r){return r.arrayBuffer()})]).then(function(parts){
+    var wasmURL=URL.createObjectURL(new Blob(parts,{type:"application/wasm"}));
+    return inst.load({coreURL:base+"ffmpeg-core.js",wasmURL:wasmURL,classWorkerURL:base+"814.ffmpeg.js"});
+  }).then(function(){
     ffmpeg={
       run:function(){return inst.exec(Array.prototype.slice.call(arguments))},
       FS:function(op,name,data){
